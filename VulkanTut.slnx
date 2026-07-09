@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="VulkanTut/VulkanTut.vcxproj" Id="6c0736f4-dda2-4045-ab39-d72c77ce1b92" />
+</Solution>
